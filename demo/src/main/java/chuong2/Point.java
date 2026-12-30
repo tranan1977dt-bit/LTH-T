@@ -1,5 +1,5 @@
 
-package com.example;
+package chuong2;
 
 public class Point {
     // 1. Khai báo thuộc tính

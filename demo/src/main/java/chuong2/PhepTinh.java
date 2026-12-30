@@ -1,4 +1,5 @@
-package com.example;
+
+package chuong2;
 import java.util.Scanner;
 
 public class PhepTinh {
@@ -16,6 +17,7 @@ public class PhepTinh {
         return x + y;
     }
 
+    @SuppressWarnings("ConvertToTryWithResources")
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -25,6 +27,8 @@ public class PhepTinh {
 
         System.out.print("Nhap y: ");
         int y = sc.nextInt();
+
+        sc.close(); // Dong Scanner
 
         // Tao doi tuong
         PhepTinh pt = new PhepTinh(x, y);
